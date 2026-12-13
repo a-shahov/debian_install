@@ -203,3 +203,7 @@ LogLevelMax=warning
 EOF
 systemctl daemon-reload
 systemctl restart rtkit-daemon.service
+
+
+# env variables
+SYSTEMD_LESS=FRXMK  # without S, make global
