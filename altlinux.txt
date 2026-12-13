@@ -192,3 +192,14 @@ sing-box run -c .config/sing-box/config.json
 capslock = f13
 
 systemctl enable --now keyd
+
+
+# rtkit logs
+
+mkdir -p /etc/systemd/system/rtkit-daemon.service.d
+tee /etc/systemd/system/rtkit-daemon.service.d/override.conf > /dev/null <<'EOF'
+[Service]
+LogLevelMax=warning
+EOF
+systemctl daemon-reload
+systemctl restart rtkit-daemon.service
