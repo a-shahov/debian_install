@@ -136,7 +136,7 @@ apt-get install git wget curl openssh-common qtile kitty
 apt-get install zip unzip flatpak wl-clipboard
 apt-get install sing-box
 apt-get install keyd
-apt-get install tlegram-desktop libqt6-wlshellintegration
+apt-get install telegram-desktop libqt6-wlshellintegration
 
 systemctl start/enable seatd
 groupadd seat xgrp
