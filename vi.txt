@@ -1,0 +1,77 @@
+[other]
+CTRL-A - play with numbers
+CTRL-G - where am i
+ZZ - wq
+
+
+[moves]
+gg - first line
+G - last line
+
+h,j,k,l - make work in insert mode
+
+n% - 0% - 100% move no document
+
+H - cursos top with count
+M - cursos middle
+L - cursos bot with count
+
+zz - very usefull, center window with cursor
+
+} - to next paragraph (down)
+{ - to prev paragraph
+
+CTRL-F - pgdown
+CTRL-B - pgup
+
+CTRL-D - scroll window down count lines
+CTRL-U - scroll window up count lines
+
+CTRL-E - scroll window down count lines without cursor
+CTRL-Y - scroll window up count lines without cursor
+
+CTRL-] - go to tag
+CTRL-O - go back
+CTRL-I or TAB - go forward
+
+mx - make mark unser cursor
+`x or 'x - go to mark x
+    ' - pos before jump
+
+:jump - history of jumps
+
+v, V, CTRL-V - visual mode
+o, O - change visual mode direction
+
+"*yy - copy to clipboard
+"*p - paste from clipboard
+
+dG - delete until the end
+dgg - delete until the start
+daw - delete word from any cursor position
+
+text objects:
+aw, iw, as, is, ap, ip, a], i]
+
+g~ - swap case
+gU - upper case
+gu - lower case
+
+
+[options]
+number - for numbers
+relativenumber - for rel numbers
+startofline - curson to start of line
+smoothscroll - for big lines
+matchpairs - for % command
+ruler - cursor information
+statusline - status line
+laststatus=3 - always show only one statusline
+scrolloff - number of screen lines to keep above and below the cursor
+
+
+[plugins]
+neoscroll.nvim
+marks.nvim (?)
+nvim-treesitter
+nvim-treesitter-textobjects

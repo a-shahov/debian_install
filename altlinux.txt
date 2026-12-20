@@ -3,7 +3,7 @@
 2) кастомизация qtile bar (переставить виджеты) LaunchBar
 3) обои рабочего стола с подсказками (qtile, kitty, wpa_cli, bluetoothctl, wpctl)
 4) zsh
-5) nvim
+5) nvim (передвижение по блокам, комментирование блоков, сдвиг блоков, передвижение в I, тэги)
 6) apps on startup + Match
 7) startup qtile
 8) login manager ly?
@@ -132,7 +132,7 @@ https://www.altlinux.org/Udev
 
 apt-get install gcc zsh seatd libwlroots12 xorg-xwayland
 apt-get install mesa-info libva-intel-media-driver
-apt-get install git wget curl openssh-common qtile kitty
+apt-get install git wget curl openssh-common qtile kitty nvim
 apt-get install zip unzip flatpak wl-clipboard
 apt-get install sing-box
 apt-get install keyd
